@@ -11,7 +11,7 @@
 (function () {
     'use strict';
 
-    var UPDATE_REPO = 'acrazypie/palette-mobile';
+    var UPDATE_REPO = 'egenesi0/palette-mobile';
     var LATEST_RELEASE_URL = 'https://api.github.com/repos/' + UPDATE_REPO + '/releases/latest';
     var APK_NAME = /^palette-[\w.-]*\.apk$/;
 
