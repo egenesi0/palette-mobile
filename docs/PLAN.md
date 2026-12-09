@@ -1,6 +1,6 @@
 # Palette app: plan
 
-Goal: ship Palette ([colorPaletteGenerator](https://github.com/acrazypie/colorPaletteGenerator))
+Goal: ship Palette ([colorPaletteGenerator](https://github.com/egenesi0/colorPaletteGenerator))
 as an iOS and Android app, the same way Color Game and Sudoku were shipped: a thin Capacitor
 shell around the unchanged web project, plus a small `native/` layer for what only an app can do.
 

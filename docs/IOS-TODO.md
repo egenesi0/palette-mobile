@@ -19,7 +19,7 @@ The Simulator does **not** need a paid account.
 ## Steps on the Mac
 
 ```bash
-git clone --recurse-submodules https://github.com/acrazypie/palette-mobile.git && cd palette-mobile
+git clone --recurse-submodules https://github.com/egenesi0/palette-mobile.git && cd palette-mobile
 npm ci
 npm run ios          # build web → cap sync → opens Xcode
 ```

@@ -21,10 +21,10 @@ function check(label, actual, expected) {
 }
 
 const SHA = 'a'.repeat(64);
-const URL = 'https://github.com/acrazypie/palette-mobile/releases/download/v1.2/palette-v1.2.apk';
+const URL = 'https://github.com/egenesi0/palette-mobile/releases/download/v1.2/palette-v1.2.apk';
 const release = (over = {}) => ({
   tag_name: 'v1.2',
-  html_url: 'https://github.com/acrazypie/palette-mobile/releases/tag/v1.2',
+  html_url: 'https://github.com/egenesi0/palette-mobile/releases/tag/v1.2',
   body: 'Notes',
   draft: false,
   prerelease: false,
