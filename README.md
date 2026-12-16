@@ -98,3 +98,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 ## License
 
 GPL-3.0, see [LICENSE](LICENSE). The web generator in `web/` keeps its own MIT license.
+
+## Development
+
+[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
